@@ -1,0 +1,17 @@
+VisionGuard/
+│
+├── README.md
+├── requirements.txt
+├── main.py
+├── camera_test.py
+├── motion_detection.py
+├── face_recognition.py
+├── weapon_detection.py
+├── low_light.py
+├── alert.py
+├── dataset/
+│   └── authorized_person/ (your collected face images)
+├── models/
+│   └── face_model.yml
+├── images/ (sample screenshots for README)
+└── docs/ (optional: report, PPT)
